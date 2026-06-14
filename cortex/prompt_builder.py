@@ -2,7 +2,7 @@ import os
 from typing import List, Dict
 
 _WORKSPACE = os.path.join(os.path.dirname(os.path.dirname(__file__)), "workspace")
-_FILES = ["SOUL.md", "IDENTITY.md", "TOOLS.md", "USER.md"]
+_FILES = ["SOUL.md", "IDENTITY.md", "TOOLS.md", "USER.md", "MEMORY.md"]
 
 
 class SystemPromptBuilder:
